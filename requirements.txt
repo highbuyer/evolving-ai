@@ -1,0 +1,2 @@
+# EvolvingAI 依赖
+ollama>=0.3.0
